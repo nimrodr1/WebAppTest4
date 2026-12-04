@@ -16927,16 +16927,21 @@ datacounter = datacounter +11;
 		//	 else if (DataObject.Model == "4") DataObject.Model = "G 360 A4x2 NA";																 
 		//	 else DataObject.Model = "---";		
 			 
-				if (DataObject.Model == "1") DataObject.Model = "P 320 B 6x2*4NA";
-				else if (DataObject.Model == "2") DataObject.Model = "P 360 A4x2NA";
-				else if (DataObject.Model == "3") DataObject.Model = "P 320 B4x2NA";	
-				else if (DataObject.Model == "4") DataObject.Model = "G 360 A4x2NA";
-				else if (DataObject.Model == "5") DataObject.Model = "P 390 A4x2NA";			  
+				if (DataObject.Model == "1") DataObject.Model = "P 320 B 6x2*4NA RIGID";
+				else if (DataObject.Model == "2") DataObject.Model = "P 360 A4x2NA TRACTOR";
+				else if (DataObject.Model == "3") DataObject.Model = "P 320 B4x2NA RIGID";	
+				else if (DataObject.Model == "4") DataObject.Model = "G 360 A4x2NA TRACTOR";
+				else if (DataObject.Model == "5") DataObject.Model = "P 390 A4x2NA TRACTOR";			  
 				else DataObject.Model = "---";		 
 			 
-			 
-			 
-			 
+			 /*
+									if (Model == "1")      Vehicle_Type = "RIGID"; //rigid
+								else if (Model == "2") Vehicle_Type = "TRACTOR"; // tractor
+								else if (Model == "3") Vehicle_Type = "RIGID"; // rigid	
+								else if (Model == "4") Vehicle_Type = "TRACTOR"; // tractor
+								else if (Model == "5") Vehicle_Type = "TRACTOR";// tractor		  
+								else Vehicle_Type = "";			 
+			 */
 			 
 
 			 if (DataObject.Customer == "1") DataObject.Customer = "Centurion Truck Rental";
